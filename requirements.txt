@@ -5,3 +5,5 @@ scipy
 scikit-learn
 emoji
 matplotlib
+plotly
+nbformat>=4.2.0
