@@ -1,0 +1,11 @@
+.venv/
+__pycache__
+cache/
+data
+4.2.0
+experiments.docx
+main.tex
+references.bib
+skillscope_runs.log
+model_artifacts
+competition_baseline\skillscope_data
