@@ -48,7 +48,7 @@
   "n_labels_with_positives": 142,
   "level2_mode": "blend",
   "force_one_label": false,
-  "model_path": "model_artifacts\\skillscope_original.pkl",
+  "model_path": "model_artifacts\\rase_leak_free.pkl",
   "seed": 42,
   "split_seed": 42,
   "timestamp": "2026-11-15T11:56:30",

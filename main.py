@@ -3,8 +3,10 @@
 
 run:
 data leakage: python main.py data\skillscope_data.db --protocol baseline --save-model --output results_leaky.json
+  -> saves model_artifacts/rase_leaky.pkl
 
 no data leakage: python main.py data\skillscope_data.db --save-model --output results_nonleaky.json
+  -> saves model_artifacts/rase_leak_free.pkl
 
 Prints micro/macro/weighted precision, recall, F1 and the runtime, and writes
 the same numbers to results.json.
@@ -815,7 +817,10 @@ def run(a, dataset, protocol, save_model, model_dir):
     model_path = None
     if save_model:
         model_dir.mkdir(parents=True, exist_ok=True)
-        model_path = model_dir / f"skillscope_{protocol}.pkl"
+        # original = leak-free hold-out; baseline = leaky diagnostic protocol
+        model_name = {"original": "rase_leak_free.pkl",
+                      "baseline": "rase_leaky.pkl"}[protocol]
+        model_path = model_dir / model_name
         joblib.dump({"featurizer": feat, "stack": stack, "label_cols": label_cols,
                      "protocol": protocol, "seed": a.seed,
                      "repo_vocab": repo_vocab, "auth_vocab": auth_vocab},
