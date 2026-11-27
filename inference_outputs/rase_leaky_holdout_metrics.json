@@ -1,0 +1,37 @@
+{
+  "protocol": "baseline",
+  "n_test": 32862,
+  "metrics": {
+    "micro": {
+      "precision": 0.9974981986557838,
+      "recall": 0.9098835267371325,
+      "f1": 0.9516785935651096
+    },
+    "macro": {
+      "precision": 0.6238226678922216,
+      "recall": 0.3160445116358303,
+      "f1": 0.39720811834447023
+    },
+    "weighted": {
+      "precision": 0.9965155779575453,
+      "recall": 0.9098835267371325,
+      "f1": 0.9422018760150738
+    },
+    "macro_present_labels": {
+      "precision": 0.9533064713564232,
+      "recall": 0.48296942975334645,
+      "f1": 0.6070011385968311
+    }
+  },
+  "paper_baseline": {
+    "precision": 0.908,
+    "recall": 0.876,
+    "f1": 0.889
+  },
+  "delta_micro_f1": 0.06267859356510963,
+  "build_seconds": 7.621607799999765,
+  "inference_seconds": 191.0555652000039,
+  "inference_ms_per_issue": 5.813875150630026,
+  "model_path": "C:\\Users\\nooru\\Documents\\skill_final\\model_artifacts\\rase_leaky.pkl",
+  "note": "Diagnostic only; not used for competition eligibility."
+}
