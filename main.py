@@ -71,8 +71,11 @@ ART_METADATA_COLUMNS = [
     "closed_at", "userlogin", "author_name", "most_recent_commit", "filename",
     "file_commit", "api", "function_name", "api_domain", "subdomain",
 ]
-TARGET = {"precision": 0.7848, "recall": 0.3859, "f1": 0.5173}   # competition score to beat
-BASELINE = {"precision": 0.908, "recall": 0.876, "f1": 0.889}    # paper baseline (leaky protocol)
+# Leak-free eligibility floor from competition_baseline/results_variant_1.json
+TARGET = {"precision": 0.7608663765706742, "recall": 0.3248512681348502,
+          "f1": 0.45530881535445744}
+# Leakage-prone SkillScope RF+TF-IDF numbers from the SkillScope paper
+BASELINE = {"precision": 0.908, "recall": 0.876, "f1": 0.889}
 N_FEATS = 17
 L2_COLS = [0, 1, 2, 3, 4, 7, 8, 9, 11, 13, 14, 15]
 BAD_AUTHORS = {"unknown", "nan", "none", ""}
